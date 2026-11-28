@@ -37,7 +37,7 @@ MAKEFUN_INPUT_DIR=path/to/kit/practice/input MAKEFUN_OUTPUT_DIR=out node main.ts
 
 ## Practice-set result
 
-Scored with the kit's own scorer on the practice set: **705,347** (all 8
+Scored with the kit's own scorer on the practice set: **705,452** (all 8
 instances answered, all pixel-exact), against the house baseline
 fixed-paeth 1.0.0's **420,399**.
 
